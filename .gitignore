@@ -1,0 +1,48 @@
+# Node dependencies
+node_modules
+
+# Python virtual environments
+.venv
+__pycache__/
+
+# Logs
+logs
+*.log
+
+# Misc
+.DS_Store
+.fleet
+.idea
+*.iml
+
+# Local env files
+.env
+.env.*
+!.env.example
+
+# VSC
+.history
+
+/storage/
+
+# Flutter / Dart
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+.packages
+build/
+coverage/
+
+# Android local state and signing material
+android/.gradle/
+android/local.properties
+android/key.properties
+*.jks
+*.keystore
+.secrets/
+
+# Generated media fixtures are intentionally not versioned.
+test_assets/generated/
+
+# Local-only page capture server notes.
+**/private/
